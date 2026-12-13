@@ -584,6 +584,7 @@ impl App {
         win.set_cursor_visible(!self.cursor_hidden);
         *HWND.lock().unwrap() = hwnd_of(&win);
         self.window = Some(win);
+        crate::splash::close();
     }
 
     /// Fullscreen but not filling the display: Windows gave the window its first size and place
