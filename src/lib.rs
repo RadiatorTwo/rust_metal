@@ -13,3 +13,4 @@ pub mod lift;
 pub mod platform;
 pub mod rt;
 pub mod smc;
+pub mod splash;
